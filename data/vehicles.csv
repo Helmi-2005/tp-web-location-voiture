@@ -1,0 +1,53 @@
+id,category,brand,model,power,pricePerDay,available
+1,Citadine,Renault,Clio,90,120,true
+2,Citadine,Peugeot,208,100,130,true
+3,Berline,Peugeot,508,130,180,true
+4,Commerciale,Renault,Kangoo,95,150,true
+5,Berline,Volkswagen,Passat,150,200,true
+6,Citadine,Renault,Twingo,75,100,true
+7,Citadine,Citroën,C3,83,115,true
+8,Citadine,Kia,Picanto,67,95,true
+9,Citadine,Hyundai,i10,67,95,false
+10,Citadine,Fiat,500,69,105,true
+11,Citadine,Volkswagen,Polo,95,125,true
+12,Citadine,Seat,Ibiza,95,122,true
+13,Citadine,Opel,Corsa,100,128,false
+14,Citadine,Toyota,Yaris,116,135,true
+15,Citadine,Dacia,Sandero,90,100,true
+16,Citadine,Skoda,Fabia,95,120,true
+17,Citadine,Suzuki,Swift,83,110,true
+18,Citadine,Ford,Fiesta,100,125,true
+19,Citadine,Nissan,Micra,92,118,false
+20,Citadine,Hyundai,i20,100,125,true
+21,Berline,Renault,Talisman,160,190,true
+22,Berline,Peugeot,308,130,160,true
+23,Berline,Citroën,C5 X,130,175,true
+24,Berline,Skoda,Octavia,150,170,true
+25,Berline,Toyota,Corolla,140,165,true
+26,Berline,Honda,Civic,129,170,false
+27,Berline,Mazda,3,122,165,true
+28,Berline,Hyundai,Elantra,123,160,true
+29,Berline,Kia,K5,160,185,true
+30,Berline,Audi,A4,190,260,true
+31,Berline,BMW,Série 3,184,280,true
+32,Berline,Mercedes,Classe C,204,300,false
+33,Berline,Volvo,S60,190,250,true
+34,Berline,Ford,Mondeo,150,175,true
+35,Berline,Volkswagen,Golf,150,155,true
+36,Berline,Peugeot,301,99,125,true
+37,Berline,Hyundai,Accent,100,130,true
+38,Commerciale,Peugeot,Partner,100,150,true
+39,Commerciale,Citroën,Berlingo,100,148,true
+40,Commerciale,Renault,Trafic,120,220,true
+41,Commerciale,Peugeot,Expert,120,225,false
+42,Commerciale,Fiat,Doblo,105,145,true
+43,Commerciale,Ford,Transit Connect,100,155,true
+44,Commerciale,Ford,Transit,130,260,true
+45,Commerciale,Mercedes,Vito,136,280,true
+46,Commerciale,Volkswagen,Caddy,102,160,true
+47,Commerciale,Volkswagen,Transporter,150,290,false
+48,Commerciale,Opel,Vivaro,120,215,true
+49,Commerciale,Fiat,Ducato,140,270,true
+50,Commerciale,Renault,Master,135,275,true
+51,Commerciale,Iveco,Daily,160,320,true
+52,Commerciale,Toyota,Proace,120,230,true

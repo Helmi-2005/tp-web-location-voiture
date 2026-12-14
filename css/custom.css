@@ -1,0 +1,63 @@
+/* =====================================================================
+   AUTO RENT — Styles complémentaires pour les pages Bootstrap
+   (index2.html, index3.html, catalogue.html, devis.html, contact.html)
+   ===================================================================== */
+
+/* Identité visuelle : bleu pétrole + ambre */
+:root { --ar-primary: #0a6c74; --ar-primary-dark: #085a61; --ar-accent: #f2b134; }
+
+.btn-primary {
+    --bs-btn-bg: var(--ar-primary); --bs-btn-border-color: var(--ar-primary);
+    --bs-btn-hover-bg: var(--ar-primary-dark); --bs-btn-hover-border-color: var(--ar-primary-dark);
+    --bs-btn-active-bg: #06484d; --bs-btn-active-border-color: #06484d;
+    --bs-btn-disabled-bg: var(--ar-primary); --bs-btn-disabled-border-color: var(--ar-primary);
+}
+.btn-outline-primary {
+    --bs-btn-color: var(--ar-primary); --bs-btn-border-color: var(--ar-primary);
+    --bs-btn-hover-bg: var(--ar-primary); --bs-btn-hover-border-color: var(--ar-primary);
+    --bs-btn-active-bg: var(--ar-primary-dark); --bs-btn-active-border-color: var(--ar-primary-dark);
+}
+.navbar-brand { color: var(--ar-accent) !important; letter-spacing: .08em; }
+
+html { scroll-behavior: smooth; }
+section[id], header[id] { scroll-margin-top: 70px; }
+
+/* Carousel (Partie 2) */
+.carousel-item img { height: clamp(220px, 40vw, 420px); object-fit: cover; }
+.carousel-caption { background: rgba(0, 0, 0, .55); border-radius: .5rem; }
+
+/* Cards (Partie 2) */
+.card-img-top { height: 200px; object-fit: cover; }
+
+/* Messages de script.js (Parties 1 et 2) */
+.message { font-weight: 600; margin: 0; }
+.message.erreur { color: var(--bs-danger); }
+.message.succes { color: var(--bs-success); }
+
+/* Lignes du devis (Partie 4) */
+.ligne {
+    display: flex; justify-content: space-between; gap: 1rem;
+    padding: .35rem 0; border-bottom: 1px dashed var(--bs-border-color);
+}
+
+/* Amélioration IA n°3 : apparition progressive des cartes */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* Amélioration IA n°1 : mode sombre — adaptation du thème Select2 */
+[data-bs-theme="dark"] .select2-container--bootstrap-5 .select2-selection,
+[data-bs-theme="dark"] .select2-container--bootstrap-5 .select2-dropdown,
+[data-bs-theme="dark"] .select2-container--bootstrap-5 .select2-search__field {
+    background-color: var(--bs-body-bg); color: var(--bs-body-color); border-color: var(--bs-border-color);
+}
+[data-bs-theme="dark"] .select2-container--bootstrap-5 .select2-selection__rendered { color: var(--bs-body-color); }
+
+/* Partie 4, étape 5 : impression du devis (seul le devis est imprimé) */
+@media print {
+    .reveal { opacity: 1 !important; transform: none !important; }
+    body { background: #fff !important; }
+    #devis { border: none !important; box-shadow: none !important; }
+    #devis, #devis * { color: #000 !important; background: transparent !important; border-color: #000 !important; }
+    #devis .ligne { border-bottom: 1px dotted #000; }
+}
