@@ -1,7 +1,4 @@
-# Mini-projet de location de voitures
-
-TP *Programmation Web* — ENET'Com Sfax.
-
+TP *Programmation Web* 
 **Membres du groupe :** Helmi Adouini
 
 ## Technologies et bibliothèques
@@ -14,7 +11,6 @@ TP *Programmation Web* — ENET'Com Sfax.
 | Données | `data/vehicles.csv` (52 véhicules) |
 | Outils | Git / GitHub, IA générative |
 
-Les bibliothèques sont chargées par CDN : une connexion Internet est nécessaire pour les versions 2, 3 et 4.
 
 ## Architecture
 
